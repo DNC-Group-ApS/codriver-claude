@@ -1,0 +1,14 @@
+{
+  "name": "codriver",
+  "displayName": "Codriver",
+  "version": "0.1.0",
+  "description": "Få overblik over åbne opgaver og kommende leveringer i Codriver. Find den tilknyttede sag, søg i brugte biler, kundenavne og leads, og se hvad der kræver opfølgning.",
+  "author": {
+    "name": "Digital Nordic Car Group ApS",
+    "url": "https://codriver.dk"
+  },
+  "homepage": "https://codriver.dk",
+  "privacyPolicyUrl": "https://codriver.dk/privacy",
+  "license": "UNLICENSED",
+  "keywords": ["bilforhandler", "opgaver", "brugte biler", "leads", "leveringer"]
+}

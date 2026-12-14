@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "codriver": {
+      "type": "http",
+      "url": "https://mcp.codriver.dk/claude/mcp"
+    }
+  }
+}
